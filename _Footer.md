@@ -1,1 +1,1 @@
-©2026 PAPEREE Wiki由人类编写
+©2026 PAPEREE 该Wiki由人类编写 保留署名 其他随意
